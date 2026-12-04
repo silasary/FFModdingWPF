@@ -52,7 +52,8 @@ public class FF12JunkItemPlacer : JunkItemPlacer<ItemLocation>
                     i.Rank >= equipRando.itemData[orig.Item1].Rank - rankRange &&
                     i.Rank <= equipRando.itemData[orig.Item1].Rank + rankRange &&
                     i.Rank <= 10 &&
-                    !i.Traits.Contains("Ignore"));
+                    !i.Traits.Contains("Ignore") &&
+                    !i.Traits.Contains("APOnly"));
 
                 repItem = RandomNum.SelectRandomOrDefault(possible)?.ID;
             } while (repItem == null);
