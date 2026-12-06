@@ -488,7 +488,6 @@ public partial class ShopRando : Randomizer
 
             possible.RemoveAll(i => equipRando.itemData.ContainsKey(i) && equipRando.itemData[i].Traits.Contains("Ignore"));
             possible.RemoveAll(i => equipRando.itemData.ContainsKey(i) && equipRando.itemData[i].Traits.Contains("BazaarIgnore"));
-            possible.RemoveAll(i => equipRando.itemData.ContainsKey(i) && equipRando.itemData[i].Traits.Contains("APOnly"));
 
             possible.RemoveAll(i => bazaarUsed.Contains(i));
         }
